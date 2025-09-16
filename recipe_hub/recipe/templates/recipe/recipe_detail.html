@@ -1,0 +1,10 @@
+{% extends 'base.html' %} {% block title %} {{ recipe.title }}{% endblock %} 
+
+
+
+{% block content %}
+<h1>Our Favorite Recipe</h1>
+<div class="recipe-grid">
+  {% include 'partials/card.html' with recipe=recipe %}
+</div>
+{% endblock %}

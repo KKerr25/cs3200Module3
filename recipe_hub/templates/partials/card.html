@@ -1,0 +1,8 @@
+<div class="recipe-card">
+  <h3>{{ recipe.title }}</h3>
+  <p><strong>Category:</strong> {{ recipe.get_category_display }}</p>
+  <ul>
+    <li>{{ ingredient}}</li>
+  </ul>
+  <p>{{ recipe.instructions|truncatewords:20 }}</p>
+</div>

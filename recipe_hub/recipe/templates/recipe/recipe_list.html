@@ -1,0 +1,6 @@
+{% extends 'base.html' %} {%block content%}
+<div class="recipe-grid">
+  {% for recipe in recipes %} {% include 'partials/card.html' %} {% endfor%}
+</div>
+
+{%endblock%}

@@ -1,0 +1,12 @@
+
+{% extends 'base.html' %} {%block title%} Home {%endblock%} {%block content%}
+
+<div>
+  <h2>Welcome to my recipe website!</h2>
+  <p>I hope you enjoy</p>
+</div>
+<div class="recipe-grid">
+  {% for recipe in recipes %} {% include 'partials/card.html' %} {% endfor%}
+</div>
+
+{%endblock%}

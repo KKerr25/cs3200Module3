@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ category|title }} Recipes{% endblock %}
+
+{% block content %}
+  <h1>{{ category|title }} Recipes</h1>
+
+  {% if recipes %}
+    <div class="recipe-grid">
+      {% for recipe in recipes %}
+        {% include 'partials/card.html' with recipe=recipe %}
+      {% endfor %}
+    </div>
+  {% else %}
+    <p class="no-results">No recipes found in this category. Try another one!</p>
+  {% endif %}
+{% endblock %}

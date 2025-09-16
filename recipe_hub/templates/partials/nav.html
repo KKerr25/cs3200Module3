@@ -1,0 +1,9 @@
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'styles/nav.css' %}">
+<nav class="navbar">
+  <ul class="nav-links">
+    <li><a href="{% url 'index' %}">Home</a></li>
+    <li><a href="{% url 'admin:index' %}">Admin</a></li>
+  </ul>
+</nav>
